@@ -1,3 +1,4 @@
 User-agent: *
+Disallow: /cdn-cgi/l/email-protection
 Allow: /
 Sitemap: https://jadeltechrd.com/sitemap.xml
